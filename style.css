@@ -1,0 +1,56 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.head{
+    display: flex;
+    align-items: center;
+    gap: 40vw;
+}
+.heading h1{
+    font-size: 40px;
+    color: hwb(122 1% 64%);
+    margin-left: 20px;
+}
+.nav ul{
+    background-color:rgb(238, 233, 227);
+    display: flex;
+    justify-content: left;
+    list-style-type: none;
+    gap: 50px;
+    padding: 10px;
+}
+.nav li{
+    font-size: 20px;
+    margin-left:100px;
+}
+.content{
+    display: flex;
+    border: 1px solid #ccc;
+    height: 500px;
+}
+.side{
+    width: 20%;
+    border-right: 1px solid #ccc;
+}
+.side ul{
+    list-style-type:circle;
+    padding: 20px;
+    margin: 10px;
+}
+.main{
+    width: 80%;
+}
+.login-div{
+    background-color: rgb(232, 226, 219);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    gap: 25px;
+    flex-direction: column;
+    padding: 50px 20px;
+    margin: auto;
+    margin-top: 50px;
+    border-radius: 8px;
+}
